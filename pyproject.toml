@@ -1,0 +1,12 @@
+[tool.ruff]
+line-length = 88
+extend-ignore = ["F401"]
+
+[tool.ruff.per-file-ignores]
+# tests may manipulate sys.path; ignore F401 in tests
+"poC/tests/*" = ["F401"]
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+follow_imports = "skip"

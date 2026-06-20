@@ -1,0 +1,7 @@
+feat(poc): implement minimal battle engine
+
+Summary:
+- 添加 `poC/game_engine.py` 实现最小回合制对决逻辑
+- 添加单元测试 `poC/tests/test_battle.py`
+
+Related: #<issue-number>

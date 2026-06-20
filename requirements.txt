@@ -1,0 +1,8 @@
+pytest
+fastapi
+uvicorn
+httpx
+ruff
+mypy
+pytest-cov
+
